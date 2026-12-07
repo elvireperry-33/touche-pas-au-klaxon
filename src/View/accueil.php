@@ -1,4 +1,12 @@
+<?php
 
+// L’accueil public peut être affiché sans utilisateur connecté ni message.
+$utilisateurConnecte = $utilisateurConnecte ?? null;
+$messageTrajet = $messageTrajet ?? null;
+
+// La liste doit être fournie par index.php, même si elle est vide.
+$trajets = $trajets ?? throw new LogicException('La liste des trajets doit être fournie à la vue.');
+?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
