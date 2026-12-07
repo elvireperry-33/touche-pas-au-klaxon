@@ -1,0 +1,10 @@
+// Palette du sujet. Bootstrap utilise ces variables pour générer ses styles.
+$primary: #0074c7;
+$secondary: #00497c;
+$dark: #384050;
+$danger: #cd2c2e;
+$success: #82b864;
+$light: #f1f8fc;
+$body-bg: $light;
+
+@import "../../node_modules/bootstrap/scss/bootstrap";
